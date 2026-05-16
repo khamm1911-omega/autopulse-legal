@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — AutoPulse</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: #0f0f0f;
+      color: #e8e8e8;
+      line-height: 1.7;
+    }
+
+    header {
+      background: #000;
+      padding: 24px 32px;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      border-bottom: 3px solid #F4622A;
+    }
+
+    header .logo {
+      font-size: 28px;
+      font-weight: 900;
+      color: #F4622A;
+      letter-spacing: -1px;
+    }
+
+    header .logo span { color: #fff; }
+
+    header nav {
+      margin-left: auto;
+      display: flex;
+      gap: 24px;
+    }
+
+    header nav a {
+      color: #aaa;
+      text-decoration: none;
+      font-size: 14px;
+      transition: color 0.2s;
+    }
+
+    header nav a:hover { color: #F4622A; }
+
+    .hero {
+      background: linear-gradient(135deg, #1a0a00 0%, #0f0f0f 60%);
+      padding: 60px 32px 48px;
+      text-align: center;
+      border-bottom: 1px solid #222;
+    }
+
+    .hero h1 {
+      font-size: 38px;
+      font-weight: 900;
+      color: #fff;
+    }
+
+    .hero h1 span { color: #F4622A; }
+
+    .hero p {
+      margin-top: 12px;
+      color: #888;
+      font-size: 15px;
+    }
+
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 56px 32px 80px;
+    }
+
+    .toc {
+      background: #1a1a1a;
+      border: 1px solid #2a2a2a;
+      border-radius: 12px;
+      padding: 28px 32px;
+      margin-bottom: 56px;
+    }
+
+    .toc h2 {
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      color: #F4622A;
+      margin-bottom: 16px;
+    }
+
+    .toc ol {
+      padding-left: 20px;
+    }
+
+    .toc li {
+      margin-bottom: 6px;
+    }
+
+    .toc a {
+      color: #ccc;
+      text-decoration: none;
+      font-size: 14px;
+      transition: color 0.2s;
+    }
+
+    .toc a:hover { color: #F4622A; }
+
+    section {
+      margin-bottom: 52px;
+    }
+
+    section h2 {
+      font-size: 22px;
+      font-weight: 800;
+      color: #fff;
+      margin-bottom: 20px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid #222;
+    }
+
+    section h2 .num {
+      color: #F4622A;
+      margin-right: 8px;
+    }
+
+    section h3 {
+      font-size: 16px;
+      font-weight: 700;
+      color: #F4622A;
+      margin: 28px 0 10px;
+    }
+
+    p {
+      color: #ccc;
+      font-size: 15px;
+      margin-bottom: 14px;
+    }
+
+    ul, ol {
+      padding-left: 22px;
+      margin-bottom: 14px;
+    }
+
+    li {
+      color: #ccc;
+      font-size: 15px;
+      margin-bottom: 6px;
+    }
+
+    .highlight-box {
+      background: #1a1a1a;
+      border-left: 4px solid #F4622A;
+      border-radius: 0 8px 8px 0;
+      padding: 16px 20px;
+      margin: 20px 0;
+    }
+
+    .highlight-box p {
+      margin: 0;
+      color: #ddd;
+      font-size: 14px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 16px 0 24px;
+      font-size: 14px;
+    }
+
+    th {
+      background: #1e1e1e;
+      color: #F4622A;
+      text-align: left;
+      padding: 12px 16px;
+      font-weight: 700;
+      text-transform: uppercase;
+      font-size: 12px;
+      letter-spacing: 0.8px;
+    }
+
+    td {
+      padding: 12px 16px;
+      border-bottom: 1px solid #1e1e1e;
+      color: #ccc;
+      vertical-align: top;
+    }
+
+    tr:hover td { background: #161616; }
+
+    a {
+      color: #F4622A;
+      text-decoration: none;
+    }
+
+    a:hover { text-decoration: underline; }
+
+    footer {
+      background: #000;
+      border-top: 1px solid #1e1e1e;
+      padding: 32px;
+      text-align: center;
+    }
+
+    footer p {
+      color: #555;
+      font-size: 13px;
+      margin: 0;
+    }
+
+    footer a { color: #F4622A; }
+
+    @media (max-width: 600px) {
+      .hero h1 { font-size: 28px; }
+      .container { padding: 40px 20px 60px; }
+      header { padding: 20px; }
+      header nav { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">Auto<span>Pulse</span></div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="privacy.html">Privacy</a>
+    <a href="terms.html">Terms</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <h1>Privacy <span>Policy</span></h1>
+  <p>Last updated: May 16, 2026 &nbsp;·&nbsp; Effective: May 16, 2026</p>
+</div>
+
+<div class="container">
+
+  <div class="toc">
+    <h2>Table of Contents</h2>
+    <ol>
+      <li><a href="#information-we-collect">Information We Collect</a></li>
+      <li><a href="#how-we-use">How We Use Your Information</a></li>
+      <li><a href="#third-parties">Third-Party Services</a></li>
+      <li><a href="#bluetooth-obd">Bluetooth &amp; OBD-II Data</a></li>
+      <li><a href="#ai-processing">AI Processing (Mechanic Translator)</a></li>
+      <li><a href="#data-storage">Data Storage &amp; Security</a></li>
+      <li><a href="#data-retention">Data Retention</a></li>
+      <li><a href="#your-rights">Your Rights</a></li>
+      <li><a href="#childrens-privacy">Children's Privacy</a></li>
+      <li><a href="#changes">Changes to This Policy</a></li>
+      <li><a href="#contact">Contact Us</a></li>
+    </ol>
+  </div>
+
+  <div class="highlight-box">
+    <p><strong>Plain English summary:</strong> AutoPulse connects to your car via Bluetooth to read diagnostic data. We store that data to build your vehicle's health history and generate predictions. We never sell your data. Your vehicle data is processed by AI only when you explicitly request a Mechanic Translation.</p>
+  </div>
+
+  <!-- 1 -->
+  <section id="information-we-collect">
+    <h2><span class="num">1.</span> Information We Collect</h2>
+
+    <h3>Account Information</h3>
+    <p>When you create an account, we collect your name, email address, and a hashed password. We never store your password in plain text.</p>
+
+    <h3>Vehicle Information</h3>
+    <p>To track your vehicle's health, we collect:</p>
+    <ul>
+      <li>Vehicle Identification Number (VIN)</li>
+      <li>Make, model, year, and trim</li>
+      <li>Current and historical mileage readings</li>
+      <li>Service history records you enter manually or that are imported</li>
+    </ul>
+
+    <h3>OBD-II Sensor Data</h3>
+    <p>When you connect an OBD-II Bluetooth adapter, we collect live and historical readings including:</p>
+    <ul>
+      <li>Engine RPM, vehicle speed, coolant temperature, engine load</li>
+      <li>Battery voltage and charging system readings</li>
+      <li>Fuel trim and fuel level data</li>
+      <li>Diagnostic Trouble Codes (DTCs) and MIL (check engine) status</li>
+    </ul>
+    <p>This data is associated with your vehicle and stored securely on our servers to power health predictions over time.</p>
+
+    <h3>Location Data</h3>
+    <p>With your permission, AutoPulse uses your approximate location to suggest nearby auto repair shops when issues are detected. We do not track your location in the background or store precise location history.</p>
+
+    <h3>Usage &amp; Crash Data</h3>
+    <p>We use Sentry to collect anonymized crash reports and error logs to improve app stability. These reports do not contain personally identifiable information or vehicle data.</p>
+  </section>
+
+  <!-- 2 -->
+  <section id="how-we-use">
+    <h2><span class="num">2.</span> How We Use Your Information</h2>
+
+    <table>
+      <thead>
+        <tr><th>Purpose</th><th>Data Used</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Generate vehicle health predictions</td><td>OBD readings, mileage, service history</td></tr>
+        <tr><td>Send maintenance reminders</td><td>Email, service intervals, mileage</td></tr>
+        <tr><td>Power the Mechanic Translator</td><td>Vehicle info, health scores, OBD data (on request only)</td></tr>
+        <tr><td>Process subscription billing</td><td>Email (handled by Stripe — we never see card numbers)</td></tr>
+        <tr><td>Improve app performance</td><td>Anonymized crash reports</td></tr>
+        <tr><td>Authenticate your account</td><td>Email, hashed password</td></tr>
+      </tbody>
+    </table>
+
+    <p>We do not use your data for advertising, profiling, or any purpose beyond operating and improving AutoPulse.</p>
+  </section>
+
+  <!-- 3 -->
+  <section id="third-parties">
+    <h2><span class="num">3.</span> Third-Party Services</h2>
+    <p>AutoPulse works with the following third-party providers. Each is bound by their own privacy policy:</p>
+
+    <table>
+      <thead>
+        <tr><th>Provider</th><th>Purpose</th><th>Data Shared</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="https://www.anthropic.com/privacy" target="_blank">Anthropic</a></td>
+          <td>Mechanic Translator AI (Claude)</td>
+          <td>Vehicle info, health scores, OBD data — only when you tap "Translate"</td>
+        </tr>
+        <tr>
+          <td><a href="https://stripe.com/privacy" target="_blank">Stripe</a></td>
+          <td>Payment processing</td>
+          <td>Email address. Stripe handles all card data — we never store it.</td>
+        </tr>
+        <tr>
+          <td><a href="https://sentry.io/privacy/" target="_blank">Sentry</a></td>
+          <td>Error monitoring</td>
+          <td>Anonymized crash reports, device type, OS version</td>
+        </tr>
+        <tr>
+          <td><a href="https://railway.app/legal/privacy" target="_blank">Railway</a></td>
+          <td>Cloud hosting (backend servers)</td>
+          <td>All app data is stored on Railway's infrastructure</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p>We do not sell, rent, or trade your personal information to any third party.</p>
+  </section>
+
+  <!-- 4 -->
+  <section id="bluetooth-obd">
+    <h2><span class="num">4.</span> Bluetooth &amp; OBD-II Data</h2>
+    <p>AutoPulse uses Bluetooth Low Energy (BLE) to communicate with your OBD-II adapter. This connection is local between your phone and adapter — no Bluetooth data is transmitted to AutoPulse servers directly. The sensor readings received from the adapter are then sent securely from your phone to our servers over HTTPS.</p>
+
+    <div class="highlight-box">
+      <p>AutoPulse does not have access to your vehicle's GPS location through the OBD port. Speed readings are used solely for health scoring and are not used to track your driving routes or behavior.</p>
+    </div>
+
+    <p>Bluetooth permission is required for the core functionality of the app. You may revoke this permission in your device settings at any time, though doing so will prevent OBD connectivity.</p>
+  </section>
+
+  <!-- 5 -->
+  <section id="ai-processing">
+    <h2><span class="num">5.</span> AI Processing (Mechanic Translator)</h2>
+    <p>The Mechanic Translator feature sends a summary of your vehicle's health data to Anthropic's Claude AI model to generate plain-English explanations and cost estimates.</p>
+    <p><strong>This only happens when you explicitly tap "Get Translation."</strong> It does not run automatically or in the background.</p>
+    <p>The data sent to Anthropic includes: vehicle year, make, model, VIN, mileage, component health scores, estimated costs, risk tiers, and any active OBD fault codes. Anthropic processes this data to generate the translation and does not retain it for model training under our API agreement.</p>
+    <p>Free accounts are limited to 10 AI translations per day. Paid subscribers receive unlimited translations.</p>
+  </section>
+
+  <!-- 6 -->
+  <section id="data-storage">
+    <h2><span class="num">6.</span> Data Storage &amp; Security</h2>
+    <p>Your data is stored in a PostgreSQL database hosted on Railway's infrastructure in the United States. We implement the following security measures:</p>
+    <ul>
+      <li>All data in transit is encrypted via HTTPS/TLS 1.2+</li>
+      <li>Passwords are hashed using industry-standard algorithms — never stored in plain text</li>
+      <li>Authentication uses signed JSON Web Tokens (JWT) with short expiration windows</li>
+      <li>WebSocket connections are secured with one-time tokens that expire in 30 seconds</li>
+      <li>API endpoints are rate-limited to prevent abuse</li>
+    </ul>
+    <p>While we take security seriously, no method of electronic storage is 100% secure. We encourage you to use a strong, unique password for your AutoPulse account.</p>
+  </section>
+
+  <!-- 7 -->
+  <section id="data-retention">
+    <h2><span class="num">7.</span> Data Retention</h2>
+    <p>We retain your data for as long as your account is active. Specifically:</p>
+    <ul>
+      <li><strong>OBD sensor snapshots:</strong> Retained indefinitely to power long-term health trend analysis</li>
+      <li><strong>Service records:</strong> Retained for the life of the vehicle on your account</li>
+      <li><strong>AI translation logs:</strong> Daily usage counts are retained for billing and abuse prevention; the translated content is not stored server-side</li>
+      <li><strong>Account data:</strong> Retained until account deletion</li>
+    </ul>
+    <p>When you delete your account, all associated vehicle data, OBD snapshots, service records, and personal information are permanently deleted within 30 days.</p>
+  </section>
+
+  <!-- 8 -->
+  <section id="your-rights">
+    <h2><span class="num">8.</span> Your Rights</h2>
+    <p>Depending on your location, you may have the following rights regarding your personal data:</p>
+
+    <h3>All Users</h3>
+    <ul>
+      <li><strong>Access:</strong> Request a copy of the data we hold about you</li>
+      <li><strong>Correction:</strong> Update inaccurate information in your account settings</li>
+      <li><strong>Deletion:</strong> Delete your account and all associated data</li>
+      <li><strong>Portability:</strong> Request an export of your vehicle and service history data</li>
+    </ul>
+
+    <h3>California Residents (CCPA)</h3>
+    <p>California residents have additional rights under the California Consumer Privacy Act, including the right to know what personal information is collected, the right to opt out of sale (we do not sell data), and the right to non-discrimination for exercising privacy rights.</p>
+
+    <h3>EEA / UK Residents (GDPR)</h3>
+    <p>If you are in the European Economic Area or United Kingdom, you have rights under GDPR including the right to object to processing, the right to restrict processing, and the right to lodge a complaint with a supervisory authority.</p>
+
+    <p>To exercise any of these rights, contact us at <a href="mailto:privacy@autopulse.io">privacy@autopulse.io</a>.</p>
+  </section>
+
+  <!-- 9 -->
+  <section id="childrens-privacy">
+    <h2><span class="num">9.</span> Children's Privacy</h2>
+    <p>AutoPulse is not intended for children under the age of 13. We do not knowingly collect personal information from children under 13. If you believe a child under 13 has provided us with personal information, please contact us immediately and we will delete it.</p>
+  </section>
+
+  <!-- 10 -->
+  <section id="changes">
+    <h2><span class="num">10.</span> Changes to This Policy</h2>
+    <p>We may update this Privacy Policy from time to time. When we make material changes, we will notify you via email and in-app notification at least 7 days before the changes take effect. The "Last updated" date at the top of this page will always reflect the most recent version.</p>
+    <p>Continued use of AutoPulse after the effective date of any changes constitutes your acceptance of the updated policy.</p>
+  </section>
+
+  <!-- 11 -->
+  <section id="contact">
+    <h2><span class="num">11.</span> Contact Us</h2>
+    <p>If you have questions, concerns, or requests regarding this Privacy Policy or your personal data, please contact us:</p>
+    <ul>
+      <li><strong>Email:</strong> <a href="mailto:privacy@autopulse.io">privacy@autopulse.io</a></li>
+      <li><strong>App:</strong> Settings → Help &amp; Support → Privacy Request</li>
+    </ul>
+    <p>We will respond to all privacy-related inquiries within 30 days.</p>
+  </section>
+
+</div>
+
+<footer>
+  <p>&copy; 2026 AutoPulse &nbsp;·&nbsp; <a href="privacy.html">Privacy Policy</a> &nbsp;·&nbsp; <a href="terms.html">Terms of Service</a> &nbsp;·&nbsp; <a href="mailto:privacy@autopulse.io">privacy@autopulse.io</a></p>
+</footer>
+
+</body>
+</html>

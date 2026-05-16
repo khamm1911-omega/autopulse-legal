@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Terms of Service — AutoPulse</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: #0f0f0f;
+      color: #e8e8e8;
+      line-height: 1.7;
+    }
+
+    header {
+      background: #000;
+      padding: 24px 32px;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      border-bottom: 3px solid #F4622A;
+    }
+
+    header .logo {
+      font-size: 28px;
+      font-weight: 900;
+      color: #F4622A;
+      letter-spacing: -1px;
+    }
+
+    header .logo span { color: #fff; }
+
+    header nav {
+      margin-left: auto;
+      display: flex;
+      gap: 24px;
+    }
+
+    header nav a {
+      color: #aaa;
+      text-decoration: none;
+      font-size: 14px;
+      transition: color 0.2s;
+    }
+
+    header nav a:hover { color: #F4622A; }
+
+    .hero {
+      background: linear-gradient(135deg, #1a0a00 0%, #0f0f0f 60%);
+      padding: 60px 32px 48px;
+      text-align: center;
+      border-bottom: 1px solid #222;
+    }
+
+    .hero h1 {
+      font-size: 38px;
+      font-weight: 900;
+      color: #fff;
+    }
+
+    .hero h1 span { color: #F4622A; }
+    .hero p { margin-top: 12px; color: #888; font-size: 15px; }
+
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 56px 32px 80px;
+    }
+
+    .toc {
+      background: #1a1a1a;
+      border: 1px solid #2a2a2a;
+      border-radius: 12px;
+      padding: 28px 32px;
+      margin-bottom: 56px;
+    }
+
+    .toc h2 {
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      color: #F4622A;
+      margin-bottom: 16px;
+    }
+
+    .toc ol { padding-left: 20px; }
+    .toc li { margin-bottom: 6px; }
+    .toc a { color: #ccc; text-decoration: none; font-size: 14px; transition: color 0.2s; }
+    .toc a:hover { color: #F4622A; }
+
+    section { margin-bottom: 52px; }
+
+    section h2 {
+      font-size: 22px;
+      font-weight: 800;
+      color: #fff;
+      margin-bottom: 20px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid #222;
+    }
+
+    section h2 .num { color: #F4622A; margin-right: 8px; }
+
+    section h3 {
+      font-size: 16px;
+      font-weight: 700;
+      color: #F4622A;
+      margin: 28px 0 10px;
+    }
+
+    p { color: #ccc; font-size: 15px; margin-bottom: 14px; }
+
+    ul, ol { padding-left: 22px; margin-bottom: 14px; }
+
+    li { color: #ccc; font-size: 15px; margin-bottom: 6px; }
+
+    .warning-box {
+      background: #1a0800;
+      border: 1px solid #5a2000;
+      border-left: 4px solid #F4622A;
+      border-radius: 0 8px 8px 0;
+      padding: 20px 24px;
+      margin: 24px 0;
+    }
+
+    .warning-box p { color: #ffb380; font-size: 14px; margin: 0; }
+    .warning-box strong { color: #F4622A; }
+
+    .highlight-box {
+      background: #1a1a1a;
+      border-left: 4px solid #F4622A;
+      border-radius: 0 8px 8px 0;
+      padding: 16px 20px;
+      margin: 20px 0;
+    }
+
+    .highlight-box p { margin: 0; color: #ddd; font-size: 14px; }
+
+    a { color: #F4622A; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    footer {
+      background: #000;
+      border-top: 1px solid #1e1e1e;
+      padding: 32px;
+      text-align: center;
+    }
+
+    footer p { color: #555; font-size: 13px; margin: 0; }
+    footer a { color: #F4622A; }
+
+    @media (max-width: 600px) {
+      .hero h1 { font-size: 28px; }
+      .container { padding: 40px 20px 60px; }
+      header { padding: 20px; }
+      header nav { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">Auto<span>Pulse</span></div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="privacy.html">Privacy</a>
+    <a href="terms.html">Terms</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <h1>Terms of <span>Service</span></h1>
+  <p>Last updated: May 16, 2026 &nbsp;·&nbsp; Effective: May 16, 2026</p>
+</div>
+
+<div class="container">
+
+  <div class="toc">
+    <h2>Table of Contents</h2>
+    <ol>
+      <li><a href="#acceptance">Acceptance of Terms</a></li>
+      <li><a href="#description">Description of Service</a></li>
+      <li><a href="#disclaimer">Important Disclaimer — Not a Substitute for a Mechanic</a></li>
+      <li><a href="#accounts">Account Registration</a></li>
+      <li><a href="#subscriptions">Subscriptions &amp; Billing</a></li>
+      <li><a href="#acceptable-use">Acceptable Use</a></li>
+      <li><a href="#ip">Intellectual Property</a></li>
+      <li><a href="#liability">Limitation of Liability</a></li>
+      <li><a href="#indemnification">Indemnification</a></li>
+      <li><a href="#termination">Termination</a></li>
+      <li><a href="#governing-law">Governing Law</a></li>
+      <li><a href="#changes">Changes to These Terms</a></li>
+      <li><a href="#contact">Contact Us</a></li>
+    </ol>
+  </div>
+
+  <!-- 1 -->
+  <section id="acceptance">
+    <h2><span class="num">1.</span> Acceptance of Terms</h2>
+    <p>By downloading, installing, or using the AutoPulse mobile application ("App") or any associated services ("Service"), you agree to be bound by these Terms of Service ("Terms"). If you do not agree to these Terms, do not use the App.</p>
+    <p>These Terms constitute a legally binding agreement between you and AutoPulse ("we," "us," or "our"). You must be at least 13 years old to use AutoPulse. By using the App, you represent that you meet this age requirement.</p>
+  </section>
+
+  <!-- 2 -->
+  <section id="description">
+    <h2><span class="num">2.</span> Description of Service</h2>
+    <p>AutoPulse is a vehicle health monitoring application that:</p>
+    <ul>
+      <li>Connects to your vehicle via a Bluetooth OBD-II adapter to read live sensor data</li>
+      <li>Analyzes that data using predictive algorithms to estimate component health and failure probability</li>
+      <li>Generates plain-English explanations of vehicle issues using AI (the "Mechanic Translator")</li>
+      <li>Tracks your service history and sends maintenance reminders</li>
+      <li>Helps you prepare for mechanic appointments with cost estimates and inspection briefs</li>
+    </ul>
+    <p>AutoPulse requires a compatible OBD-II Bluetooth adapter (sold separately) and a vehicle with an OBD-II port (required on all US vehicles manufactured after 1996).</p>
+  </section>
+
+  <!-- 3 -->
+  <section id="disclaimer">
+    <h2><span class="num">3.</span> Important Disclaimer — Not a Substitute for a Mechanic</h2>
+
+    <div class="warning-box">
+      <p><strong>AutoPulse provides predictive estimates, not professional mechanical diagnoses.</strong> All health scores, failure probabilities, and cost estimates are generated by automated algorithms and AI models. They are intended to inform and guide — not to replace — the judgment of a licensed, qualified mechanic.</p>
+    </div>
+
+    <p>Specifically:</p>
+    <ul>
+      <li><strong>Predictions may be wrong.</strong> Failure probability scores are statistical estimates. A component showing 85% failure probability may still function normally; a component showing 10% may fail imminently.</li>
+      <li><strong>Cost estimates are approximations.</strong> Actual repair costs vary significantly by location, vehicle condition, labor rates, and parts availability.</li>
+      <li><strong>Do not make safety decisions based solely on AutoPulse data.</strong> If you suspect your vehicle is unsafe to drive, stop driving it and consult a qualified mechanic regardless of what AutoPulse shows.</li>
+      <li><strong>The Mechanic Translator is AI-generated.</strong> It is not reviewed or validated by a human mechanic before being displayed to you.</li>
+    </ul>
+
+    <p>AutoPulse is a decision-support tool. Always have a qualified professional inspect and diagnose your vehicle before authorizing any repair work.</p>
+  </section>
+
+  <!-- 4 -->
+  <section id="accounts">
+    <h2><span class="num">4.</span> Account Registration</h2>
+    <p>To use AutoPulse, you must create an account with a valid email address and password. You agree to:</p>
+    <ul>
+      <li>Provide accurate, current, and complete information during registration</li>
+      <li>Maintain the security of your password and not share it with others</li>
+      <li>Notify us immediately of any unauthorized access to your account</li>
+      <li>Be responsible for all activity that occurs under your account</li>
+    </ul>
+    <p>We reserve the right to suspend or terminate accounts that violate these Terms or that we determine, in our sole discretion, are engaged in fraudulent or abusive activity.</p>
+  </section>
+
+  <!-- 5 -->
+  <section id="subscriptions">
+    <h2><span class="num">5.</span> Subscriptions &amp; Billing</h2>
+
+    <h3>Free Tier</h3>
+    <p>AutoPulse offers a free tier that includes basic vehicle monitoring, limited AI translations (10 per day), and one vehicle profile. The free tier is provided as-is and may be modified or discontinued at any time.</p>
+
+    <h3>Paid Subscriptions</h3>
+    <p>Premium features are available through monthly or annual subscription plans. By subscribing, you authorize AutoPulse to charge your payment method on a recurring basis at the then-current subscription price until you cancel.</p>
+
+    <h3>Billing &amp; Payments</h3>
+    <p>All payments are processed by Stripe, Inc. AutoPulse does not store your credit card or banking information. By providing payment information, you also agree to <a href="https://stripe.com/legal" target="_blank">Stripe's Terms of Service</a>.</p>
+
+    <h3>Cancellation &amp; Refunds</h3>
+    <p>You may cancel your subscription at any time through the app (Settings → Subscription → Cancel). Cancellation takes effect at the end of the current billing period — you will retain access to premium features until then. We do not provide prorated refunds for partial billing periods.</p>
+
+    <h3>Past Due Accounts</h3>
+    <p>If a payment fails, your account will enter a grace period. If the payment is not resolved within that period, access to premium features will be suspended until the outstanding balance is paid.</p>
+
+    <h3>Price Changes</h3>
+    <p>We reserve the right to change subscription prices with 30 days' notice. Continued use of a paid subscription after the price change takes effect constitutes your acceptance of the new pricing.</p>
+  </section>
+
+  <!-- 6 -->
+  <section id="acceptable-use">
+    <h2><span class="num">6.</span> Acceptable Use</h2>
+    <p>You agree not to:</p>
+    <ul>
+      <li>Use AutoPulse for any unlawful purpose or in violation of any applicable laws</li>
+      <li>Attempt to reverse-engineer, decompile, or extract the source code of the App</li>
+      <li>Use automated tools, bots, or scripts to access the App or our APIs without permission</li>
+      <li>Attempt to circumvent rate limits, authentication, or security controls</li>
+      <li>Share your account credentials or allow others to use your account</li>
+      <li>Use the App to collect or harvest data about other users</li>
+      <li>Submit false vehicle data or service records to manipulate predictions</li>
+      <li>Interfere with or disrupt the integrity or performance of our servers or networks</li>
+    </ul>
+  </section>
+
+  <!-- 7 -->
+  <section id="ip">
+    <h2><span class="num">7.</span> Intellectual Property</h2>
+    <p>AutoPulse and all associated content, features, algorithms, and design elements are owned by AutoPulse and protected by copyright, trademark, and other intellectual property laws.</p>
+    <p>You retain ownership of all data you enter into the App (vehicle records, service history, etc.). By using AutoPulse, you grant us a limited, non-exclusive license to use that data to provide and improve the Service.</p>
+    <p>The AutoPulse name, logo, and "AP" mark are trademarks of AutoPulse. You may not use them without our prior written permission.</p>
+  </section>
+
+  <!-- 8 -->
+  <section id="liability">
+    <h2><span class="num">8.</span> Limitation of Liability</h2>
+    <p>TO THE FULLEST EXTENT PERMITTED BY LAW:</p>
+    <ul>
+      <li>AUTOPULSE IS PROVIDED "AS IS" WITHOUT WARRANTIES OF ANY KIND, EXPRESS OR IMPLIED</li>
+      <li>WE DO NOT WARRANT THAT THE APP WILL BE ERROR-FREE, UNINTERRUPTED, OR FREE OF HARMFUL COMPONENTS</li>
+      <li>WE ARE NOT LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES ARISING FROM YOUR USE OF AUTOPULSE</li>
+      <li>WE ARE NOT LIABLE FOR VEHICLE DAMAGE, MECHANICAL FAILURE, ACCIDENTS, OR REPAIR COSTS ARISING FROM RELIANCE ON AUTOPULSE PREDICTIONS OR RECOMMENDATIONS</li>
+      <li>OUR TOTAL LIABILITY TO YOU FOR ANY CLAIM ARISING FROM THESE TERMS OR YOUR USE OF THE APP SHALL NOT EXCEED THE AMOUNT YOU PAID TO AUTOPULSE IN THE 12 MONTHS PRECEDING THE CLAIM</li>
+    </ul>
+    <p>Some jurisdictions do not allow the exclusion of certain warranties or limitations of liability. In such cases, our liability is limited to the maximum extent permitted by applicable law.</p>
+  </section>
+
+  <!-- 9 -->
+  <section id="indemnification">
+    <h2><span class="num">9.</span> Indemnification</h2>
+    <p>You agree to indemnify, defend, and hold harmless AutoPulse and its officers, directors, employees, and agents from and against any claims, liabilities, damages, losses, and expenses (including reasonable legal fees) arising from:</p>
+    <ul>
+      <li>Your use of the App in violation of these Terms</li>
+      <li>Your violation of any third-party rights</li>
+      <li>Any false or inaccurate information you provide through the App</li>
+    </ul>
+  </section>
+
+  <!-- 10 -->
+  <section id="termination">
+    <h2><span class="num">10.</span> Termination</h2>
+    <p>You may delete your account at any time through Settings → Account → Delete Account. Deletion is permanent and will remove all associated data within 30 days.</p>
+    <p>We reserve the right to suspend or terminate your account at any time for violation of these Terms, suspected fraud, or any other reason at our sole discretion. If we terminate your account without cause, we will refund any prepaid subscription fees on a prorated basis.</p>
+    <p>Sections 3 (Disclaimer), 7 (Intellectual Property), 8 (Limitation of Liability), 9 (Indemnification), and 11 (Governing Law) survive termination.</p>
+  </section>
+
+  <!-- 11 -->
+  <section id="governing-law">
+    <h2><span class="num">11.</span> Governing Law</h2>
+    <p>These Terms are governed by the laws of the United States and the State of Delaware, without regard to conflict of law principles. Any dispute arising from these Terms or your use of AutoPulse shall be resolved through binding arbitration under the rules of the American Arbitration Association, except that either party may seek injunctive relief in a court of competent jurisdiction.</p>
+    <p>You waive the right to participate in any class action lawsuit or class-wide arbitration against AutoPulse.</p>
+  </section>
+
+  <!-- 12 -->
+  <section id="changes">
+    <h2><span class="num">12.</span> Changes to These Terms</h2>
+    <p>We may update these Terms from time to time. We will notify you of material changes via email and in-app notification at least 14 days before the new Terms take effect. Your continued use of AutoPulse after the effective date constitutes your acceptance of the updated Terms.</p>
+    <p>If you do not agree to the updated Terms, you must stop using AutoPulse and delete your account before the effective date.</p>
+  </section>
+
+  <!-- 13 -->
+  <section id="contact">
+    <h2><span class="num">13.</span> Contact Us</h2>
+    <p>Questions about these Terms? Contact us:</p>
+    <ul>
+      <li><strong>Email:</strong> <a href="mailto:legal@autopulse.io">legal@autopulse.io</a></li>
+      <li><strong>App:</strong> Settings → Help &amp; Support</li>
+    </ul>
+  </section>
+
+</div>
+
+<footer>
+  <p>&copy; 2026 AutoPulse &nbsp;·&nbsp; <a href="privacy.html">Privacy Policy</a> &nbsp;·&nbsp; <a href="terms.html">Terms of Service</a> &nbsp;·&nbsp; <a href="mailto:legal@autopulse.io">legal@autopulse.io</a></p>
+</footer>
+
+</body>
+</html>
